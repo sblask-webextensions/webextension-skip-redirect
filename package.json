@@ -7,7 +7,7 @@
         "geckodriver": "8.0.0",
         "globals": "17.15.1",
         "selenium-webdriver": "4.51.0",
-        "tape": "5.10.3",
+        "tape": "5.11.0",
         "web-ext": "10.10.0"
     },
     "license": "MIT",
